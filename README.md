@@ -15,3 +15,5 @@ A curated list of interactive demonstrations in machine learning and ML-adjacent
 - Unsupervised learning and preprocessing
   - K-means clustering [[demo]](https://www.naftaliharris.com/blog/visualizing-k-means-clustering/)
   - DBSCAN [[demo]](https://github.com/GeostatsGuy/DataScienceInteractivePython/blob/main/Interactive_DBSCAN.ipynb)
+- Optimization
+  - LearnMLByDoing's Lowpoint, gradient descent as a Python coding game [[demo]](https://learnmlbydoing.dev/lowpoint)
