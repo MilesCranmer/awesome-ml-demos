@@ -15,6 +15,5 @@ A curated list of interactive demonstrations in machine learning and ML-adjacent
 - Unsupervised learning and preprocessing
   - K-means clustering [[demo]](https://www.naftaliharris.com/blog/visualizing-k-means-clustering/)
   - DBSCAN [[demo]](https://github.com/GeostatsGuy/DataScienceInteractivePython/blob/main/Interactive_DBSCAN.ipynb)
-
 - Transformers and language models
   - First Weights [[code]](https://github.com/nazeeh111/First-Weights) [[demo]](https://nazeeh111.github.io/First-Weights/)
